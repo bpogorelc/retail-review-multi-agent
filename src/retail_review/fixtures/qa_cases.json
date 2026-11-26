@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "note": "Synthetic QA case records. Specialist-only fixture. No ticket writes."
+  },
+  "cases": [
+    {
+      "case_id": "QA-017",
+      "sku": "TrailStep-BOOT-001",
+      "topic": "sole_separation",
+      "status": "open",
+      "owner": "qa.owner.demo",
+      "summary": "Open investigation for TrailStep sole bonding complaints."
+    },
+    {
+      "case_id": "QA-009",
+      "sku": "PromoTee-TEE-002",
+      "topic": "print_defect",
+      "status": "closed",
+      "owner": "qa.archive.demo",
+      "summary": "Closed print-alignment case unrelated to shrinkage."
+    }
+  ]
+}

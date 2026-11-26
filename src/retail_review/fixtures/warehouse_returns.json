@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "note": "Synthetic warehouse return reasons. Specialist-only fixture."
+  },
+  "returns": [
+    {
+      "return_id": "RET-TS-501",
+      "sku": "TrailStep-BOOT-001",
+      "week": "2024-W41",
+      "reason_code": "SOLE_SEPARATION",
+      "reason_text": "Customer reported outsole peeling from upper."
+    },
+    {
+      "return_id": "RET-TS-502",
+      "sku": "TrailStep-BOOT-001",
+      "week": "2024-W41",
+      "reason_code": "SOLE_SEPARATION",
+      "reason_text": "Warehouse noted delamination at heel."
+    },
+    {
+      "return_id": "RET-TS-503",
+      "sku": "TrailStep-BOOT-001",
+      "week": "2024-W40",
+      "reason_code": "WRONG_SIZE",
+      "reason_text": "Size exchange; not a quality complaint."
+    },
+    {
+      "return_id": "RET-RG-701",
+      "sku": "RidgeGrip-SOLE-004",
+      "week": "2024-W41",
+      "reason_code": "STRAP_FAILURE",
+      "reason_text": "Ankle strap torn at rivet."
+    },
+    {
+      "return_id": "RET-RG-702",
+      "sku": "RidgeGrip-SOLE-004",
+      "week": "2024-W41",
+      "reason_code": "STRAP_FAILURE",
+      "reason_text": "Side strap stitching failed."
+    },
+    {
+      "return_id": "RET-PT-301",
+      "sku": "PromoTee-TEE-002",
+      "week": "2024-W41",
+      "reason_code": "FIT_ISSUE",
+      "reason_text": "Customer preferred different size."
+    }
+  ]
+}
